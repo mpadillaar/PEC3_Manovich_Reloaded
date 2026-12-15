@@ -61,13 +61,19 @@ Cuando nació en 2005, YouTube era un sitio para subir vídeos y verlos. Su pág
 
 En un mismo reproductor conviven, por tanto, el vídeo, el índice del libro, la visualización de datos, el hipertexto, el texto escrito y la voz sintética.
 
-<!-- Figura 1: captura de la barra de reproducción con capítulos y la gráfica «Lo más repetido» (pendiente de que el autor la haga). -->
+![Barra de reproducción de YouTube con los capítulos, la vista previa del capítulo «el niño Jesús todopoderoso» y la gráfica «Lo más repetido» sobre la barra](img/youtube-barra.png)
+
+*Figura 1.* Barra de reproducción de YouTube. La línea blanca ondulada sobre la barra es la gráfica «Lo más repetido»; la barra está dividida en capítulos y, al pasar el ratón, muestra la miniatura y el título del capítulo. Captura propia del vídeo de Guilera (2025), con licencia CC BY.
 
 ### ¿Hibridación o multimedia?
 
 La prueba que propone Manovich (2013, cap. 3) es comprobar si cambia la estructura de los datos al combinarse los medios. En la multimedia, «el vídeo sigue siendo vídeo»: una secuencia de fotogramas que se reproduce de principio a fin. Eso era el VHS que analicé en la PEC1, y también el primer YouTube. La única forma de orientarse en el tiempo de la cinta era el contador.
 
 En el YouTube actual, la línea de tiempo ya no mide solo el tiempo. Lleva escritos los títulos de los capítulos, dibuja la curva de atención de millones de espectadores y recibe enlaces desde los comentarios y la transcripción. Las técnicas no aparecen una junto a otra, sino que se cruzan: el texto sirve para navegar por el vídeo, y los datos de la audiencia cambian la forma de la barra. El resultado es lo que Manovich llama «nuevas gestalts de medios»: un vídeo que se lee, se busca y se ve a la vez, y que no se parece a ninguno de los medios de los que procede.
+
+![Vídeo de YouTube con el panel de transcripción abierto al lado; la frase del minuto 2:35 aparece resaltada](img/youtube-transcripcion.png)
+
+*Figura 2.* La transcripción avanza junto al vídeo y resalta la frase que suena en cada momento; cada línea lleva su minuto y, al pulsarla, el vídeo salta a ese instante. Captura propia del vídeo de Guilera (2025), con licencia CC BY.
 
 Al hablar de los *mashups*, Manovich (2013, cap. 3) recoge una idea que sirve aquí: incrustar un vídeo de YouTube en una página no basta para crear algo nuevo; hace falta procesar los datos para aumentar su valor. Es justo lo que hace «Lo más repetido»: convierte millones de sesiones individuales en una representación colectiva del vídeo.
 
@@ -103,6 +109,8 @@ Ayuda de YouTube. (s.f.-a). *Capítulos en vídeos*. Recuperado el 15 de diciemb
 Ayuda de YouTube. (s.f.-b). *Ver transcripciones de vídeos*. Recuperado el 15 de diciembre de 2026, de https://support.google.com/youtube/answer/15930243?hl=es
 
 Bolter, J. D. y Grusin, R. (2011). Inmediatez, hipermediación, remediación (E. Aladro, Trad.). *CIC. Cuadernos de Información y Comunicación*, *16*, 29-57. https://doi.org/10.5209/rev_CIYC.2011.v16.2 (Trabajo original publicado en 1999)
+
+Guilera, B. [Blanca Guilera]. (2025, 14 de diciembre). *¿Por que los bebés del arte medieval son TAN feos?* [Vídeo]. YouTube. https://www.youtube.com/watch?v=RHCdOzBcFFs
 
 Kay, A. y Goldberg, A. (1977). Personal dynamic media. *Computer*, *10*(3), 31-41. https://doi.org/10.1109/C-M.1977.217672
 
