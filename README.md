@@ -24,7 +24,28 @@
 
 ## Planteamiento
 
-_En redacción._
+En la PEC1 estudié el VHS como el medio que dio al espectador el control sobre el tiempo de la imagen. En la PEC2 analicé cómo Amazon Prime Video remedia el videoclub. En esta PEC3 doy el tercer paso de ese recorrido y me pregunto qué ocurre cuando la imagen en movimiento deja de imitar a un medio anterior y se mezcla con otros hasta convertirse en algo nuevo. Manovich (2013) llama a ese proceso **hibridación**.
+
+### ¿Qué es la hibridación de medios?
+
+Para Manovich (2013, cap. 3), la historia del ordenador como metamedio tiene dos fases. En la primera, que culmina con el artículo de Kay y Goldberg (1977), el software simula los medios anteriores e inventa otros nuevos. En la segunda, esos medios ya simulados empiezan a intercambiar propiedades: sus técnicas «se han convertido en elementos de software que pueden combinarse por vías que antes resultaban imposibles» (Manovich, 2013, p. 183). El autor recurre a una metáfora biológica: dentro del ordenador, las técnicas conviven como especies en un mismo ecosistema, se cruzan y dan lugar a especies nuevas, que pueden aparecer «de la noche a la mañana» (p. 118).
+
+### ¿Cómo se reconoce un híbrido?
+
+La hibridación se confunde a menudo con la multimedia, y la diferencia es la clave de este ensayo. En la multimedia, los medios aparecen uno junto a otro y cada uno conserva su interfaz. El ejemplo de Manovich es una página web con un texto y un vídeo incrustado: el texto se desplaza, el vídeo se reproduce, y ninguno afecta al otro. En un híbrido, en cambio, las técnicas de los medios se fusionan y dan pie a «nuevas gestalts de medios», una experiencia que no es la suma de sus partes (Manovich, 2013, cap. 3). Una prueba práctica que propone el autor es comprobar si cambia la estructura de los datos: en la multimedia, «el vídeo sigue siendo vídeo».
+
+La hibridación tampoco es remediación. En la remediación, un medio se apropia de las técnicas de otro para rivalizar con él o redefinirse (Bolter y Grusin, 1999/2011), como Prime Video con el videoclub. En la hibridación, las técnicas de varios medios se fusionan y nace una especie distinta.
+
+Manovich (2013, cap. 3) distingue además dos grandes tipos de híbridos. Unos ofrecen **nuevas formas de representar el mundo**, combinando o reconfigurando formatos de medios. Otros ofrecen **nuevas formas de navegar e interaccionar** con medios que ya existían, y en ellos la hibridación se produce en la interfaz.
+
+### Los dos casos
+
+He elegido un caso de cada tipo, y los dos parten de la imagen en movimiento:
+
+- **YouTube**, como hibridación en la **interfaz**: la línea de tiempo del vídeo, que en el VHS solo servía para rebobinar y avanzar, se ha fusionado con técnicas del libro, de la visualización de datos y del hipertexto.
+- **El videomapping de la Fête des Lumières de Lyon**, como hibridación en la **representación**: la animación 3D se funde con la arquitectura y crea una imagen que solo puede existir sobre ese edificio.
+
+En el primero, el vídeo se transforma dentro de la pantalla. En el segundo, sale de ella y ocupa la ciudad.
 
 ## Caso 1: YouTube
 
@@ -39,6 +60,10 @@ _En redacción._
 _En redacción._
 
 ## Referencias bibliográficas
+
+Bolter, J. D. y Grusin, R. (2011). Inmediatez, hipermediación, remediación (E. Aladro, Trad.). *CIC. Cuadernos de Información y Comunicación*, *16*, 29-57. https://doi.org/10.5209/rev_CIYC.2011.v16.2 (Trabajo original publicado en 1999)
+
+Kay, A. y Goldberg, A. (1977). Personal dynamic media. *Computer*, *10*(3), 31-41. https://doi.org/10.1109/C-M.1977.217672
 
 Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.
 
