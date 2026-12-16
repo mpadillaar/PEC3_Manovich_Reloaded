@@ -123,9 +123,9 @@ Tampoco es una remediación del espectáculo de luz y sonido o del *trampantojo*
 
 Es un híbrido de **representación**: crea una nueva forma de representar el espacio. Encaja con lo que Manovich (2013, cap. 5) llama **remezclabilidad profunda**: no se mezclan solo contenidos, sino técnicas. La cámara virtual, la iluminación simulada y la composición por capas, nacidas en el software de animación, se aplican a un edificio de piedra. Y la mezcla sigue creciendo: en 2022, el estudio Inook usó *deepfake* para que los retratos del Musée des Beaux-Arts «cantaran» sobre las fachadas de la plaza de los Terreaux, y el público eligió la obra como la mejor de esa edición (LyonMag, 2022). Pintura, inteligencia artificial y arquitectura en una sola imagen: una nueva «especie» de las que, según Manovich, aparecen «de la noche a la mañana» (2013, p. 118).
 
-![Fachada del Ayuntamiento de Lyon de noche con tres grandes rostros de retratos pintados proyectados sobre ella, ante el público de la plaza de los Terreaux](img/videomapping-grand-mix-2022.jpg)
+![Plaza de los Terreaux de noche: a la derecha, la fachada del Musée des Beaux-Arts cubierta de cuadros proyectados; a la izquierda, el Ayuntamiento con un rostro que canta; el público llena la plaza](img/videomapping-grand-mix-2022.jpg)
 
-*Figura 4.* *Grand Mix au Musée des Beaux-Arts* (estudio Inook), plaza de los Terreaux, Fête des Lumières de 2022: retratos del museo animados con inteligencia artificial y proyectados sobre la fachada del Ayuntamiento. Foto: Baudon (2022), dominio público, vía Wikimedia Commons.
+*Figura 4.* *Grand Mix au Musée des Beaux-Arts* (estudio Inook), plaza de los Terreaux, Fête des Lumières de 2022: los cuadros del museo, animados con inteligencia artificial, se proyectan sobre su fachada (derecha) y sobre la del Ayuntamiento (izquierda), donde un retrato «canta». Foto: Baudon (2022), dominio público, vía Wikimedia Commons.
 
 También ilustra su **estética híbrida**: yuxtaponer estéticas de medios distintos en una misma imagen (Manovich, 2013, p. 257). En la fachada conviven la piedra real y la animación digital, y es imposible separarlas.
 
@@ -147,7 +147,7 @@ Ayuda de YouTube. (s.f.-a). *Capítulos en vídeos*. Recuperado el 15 de diciemb
 
 Ayuda de YouTube. (s.f.-b). *Ver transcripciones de vídeos*. Recuperado el 15 de diciembre de 2026, de https://support.google.com/youtube/answer/15930243?hl=es
 
-Baudon, E. (2022). *Fête des Lumières 2022 202212 0264* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_2022_202212_0264_(52563121969).jpg
+Baudon, E. (2022). *Fête des Lumières 2022 202212 0165* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_2022_202212_0165_(52563114919).jpg
 
 Bolter, J. D. y Grusin, R. (2011). Inmediatez, hipermediación, remediación (E. Aladro, Trad.). *CIC. Cuadernos de Información y Comunicación*, *16*, 29-57. https://doi.org/10.5209/rev_CIYC.2011.v16.2 (Trabajo original publicado en 1999)
 
