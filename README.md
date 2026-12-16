@@ -96,7 +96,46 @@ Esa ventaja tiene una contrapartida, que conecta con el algoritmo de Prime Video
 
 ## Caso 2: El videomapping en la Fête des Lumières de Lyon
 
-_En redacción._
+### Cómo funciona y qué medios incorpora
+
+La Fête des Lumières nació el 8 de diciembre de 1852, cuando los vecinos de Lyon pusieron velas, los *lumignons*, en sus ventanas para celebrar la nueva estatua de la Virgen de Fourvière, una costumbre que aún se mantiene (Ville de Lyon, 2026). Desde 1999 es un festival de cuatro noches (Ville de Lyon, s.f.-a); en 2026 reunió 27 obras en lugares como la catedral de Saint-Jean, la basílica de Fourvière o la plaza de los Terreaux (Ville de Lyon, s.f.-b). Una de sus formas más características es el **videomapping**: animaciones proyectadas sobre las fachadas.
+
+Catanese (2013) lo define como una técnica de proyección sobre superficies tridimensionales que combina la imagen en movimiento, los gráficos por ordenador y la arquitectura histórica. Su proceso tiene cuatro fases:
+
+- **Levantamiento**: se mide la fachada, a menudo con escáner láser, y se crea una copia virtual en 3D.
+- **Diseño visual y sonoro**: sobre ese modelo se crean las animaciones (composición, modelado 3D, *motion graphics*) y la banda sonora.
+- **Calibración**: se hacen coincidir el modelo virtual y el edificio real, para que cada imagen caiga sobre su ventana, columna o cornisa.
+- **Proyección**: varios proyectores muy potentes cubren la fachada.
+
+![Catedral de Saint-Jean de Lyon de noche, con una proyección de colores azul, rosa y amarillo que sigue la forma de sus torres, el rosetón y los tres portales; el público llena la plaza](img/videomapping-saint-jean-2016.jpg)
+
+*Figura 3.* Videomapping sobre la catedral de Saint-Jean en la Fête des Lumières de 2016 (obra *Évolutions*, de Yann Nguema y EZ3kiel). La animación se ajusta a la geometría de la fachada: torres, rosetón y portales. Foto: Henrion (2016), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es).
+
+### ¿Hibridación o multimedia?
+
+A primera vista podría parecer una suma: un vídeo y un edificio. Sin embargo, la prueba de Manovich (2013, cap. 3) da otro resultado. En la multimedia, «el vídeo sigue siendo vídeo», un rectángulo que se puede reproducir en cualquier pantalla. En el videomapping, el «fotograma» deja de ser un rectángulo y adopta la forma de la fachada: la animación se diseña sobre el modelo 3D de un edificio concreto y no tiene sentido proyectada en otro sitio. La estructura de los datos se ha reconfigurado.
+
+Catanese (2013) lo expresa de otra manera: a diferencia de la proyección sobre una pantalla, el videomapping interactúa con la superficie y le da «una nueva lectura» (p. 165, traducción propia). La piedra no es un soporte neutro: sus ventanas, sombras y relieves forman parte de la imagen. Una fachada que parece derrumbarse o respirar no es arquitectura ni cine, sino una de las «nuevas gestalts de medios» de Manovich (2013, cap. 3).
+
+Tampoco es una remediación del espectáculo de luz y sonido o del *trampantojo*, sus antecedentes según Catanese (2013): no hay un medio que imite a otro, sino técnicas de varios medios que solo se fusionan dentro del software.
+
+### Qué tipo de hibridación
+
+Es un híbrido de **representación**: crea una nueva forma de representar el espacio. Encaja con lo que Manovich (2013, cap. 5) llama **remezclabilidad profunda**: no se mezclan solo contenidos, sino técnicas. La cámara virtual, la iluminación simulada y la composición por capas, nacidas en el software de animación, se aplican a un edificio de piedra. Y la mezcla sigue creciendo: en 2022, el estudio Inook usó *deepfake* para que los retratos del Musée des Beaux-Arts «cantaran» sobre las fachadas de la plaza de los Terreaux, y el público eligió la obra como la mejor de esa edición (LyonMag, 2022). Pintura, inteligencia artificial y arquitectura en una sola imagen: una nueva «especie» de las que, según Manovich, aparecen «de la noche a la mañana» (2013, p. 118).
+
+![Fachada del Ayuntamiento de Lyon de noche con tres grandes rostros de retratos pintados proyectados sobre ella, ante el público de la plaza de los Terreaux](img/videomapping-grand-mix-2022.jpg)
+
+*Figura 4.* *Grand Mix au Musée des Beaux-Arts* (estudio Inook), plaza de los Terreaux, Fête des Lumières de 2022: retratos del museo animados con inteligencia artificial y proyectados sobre la fachada del Ayuntamiento. Foto: Baudon (2022), dominio público, vía Wikimedia Commons.
+
+También ilustra su **estética híbrida**: yuxtaponer estéticas de medios distintos en una misma imagen (Manovich, 2013, p. 257). En la fachada conviven la piedra real y la animación digital, y es imposible separarlas.
+
+El ejemplo más cercano del libro es *Interactive Generative Stage* (Art+Com, 2002), una escenografía proyectada con la que, según Manovich (2013, cap. 3), el espacio deja de ser fondo y pasa a ser protagonista. En el videomapping el edificio pasa de decorado a obra. En Fourvière, en 2026, vi algo aún más cercano: dos músicos y un coro actuaban en directo y formaban parte del espectáculo proyectado.
+
+### Valoración personal
+
+Voy a la Fête cada año desde 2014. La mejor proyección que he visto fue la de la catedral de Saint-Jean en 2016, y en 2026 volvió a ser la que más me impresionó. Los buenos videomappings cuentan una historia y juegan con la arquitectura: el edificio, o una parte de él, parece una estructura viva que cambia, se degrada o se transforma. No es proyectar un vídeo usando el edificio como pantalla, sino hacer que la arquitectura forme parte del vídeo y de la historia. Manovich me ha dado las palabras para explicar esa intuición.
+
+Además, el videomapping es efímero: solo existe esas noches y en ese lugar, y las grabaciones no transmiten la experiencia (Catanese, 2013). Es lo contrario de YouTube, donde todo está siempre disponible. En Lyon, el software no lleva la imagen a casa: obliga a salir a la calle, como hace casi dos siglos se salía a ver las velas en las ventanas.
 
 ## Conclusiones
 
@@ -108,15 +147,29 @@ Ayuda de YouTube. (s.f.-a). *Capítulos en vídeos*. Recuperado el 15 de diciemb
 
 Ayuda de YouTube. (s.f.-b). *Ver transcripciones de vídeos*. Recuperado el 15 de diciembre de 2026, de https://support.google.com/youtube/answer/15930243?hl=es
 
+Baudon, E. (2022). *Fête des Lumières 2022 202212 0264* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_2022_202212_0264_(52563121969).jpg
+
 Bolter, J. D. y Grusin, R. (2011). Inmediatez, hipermediación, remediación (E. Aladro, Trad.). *CIC. Cuadernos de Información y Comunicación*, *16*, 29-57. https://doi.org/10.5209/rev_CIYC.2011.v16.2 (Trabajo original publicado en 1999)
+
+Catanese, R. (2013). 3D architectural videomapping. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences*, *XL-5/W2*, 165-169. https://doi.org/10.5194/isprsarchives-XL-5-W2-165-2013
 
 Guilera, B. [Blanca Guilera]. (2025, 14 de diciembre). *¿Por que los bebés del arte medieval son TAN feos?* [Vídeo]. YouTube. https://www.youtube.com/watch?v=RHCdOzBcFFs
 
+Henrion, A. (2016). *\_MG\_0788 (2)* [Fotografía]. Flickr. https://www.flickr.com/photos/54alain2309/51759045624/
+
 Kay, A. y Goldberg, A. (1977). Personal dynamic media. *Computer*, *10*(3), 31-41. https://doi.org/10.1109/C-M.1977.217672
+
+LyonMag. (2022, 12 de diciembre). *Le Grand Mix du musée des Beaux-Arts aux Terreaux sacré meilleure illumination de la Fête des Lumières 2022*. https://www.lyonmag.com/article/127388/le-grand-mix-du-musee-des-beaux-arts-aux-terreaux-sacre-meilleure-illumination-de-la-fete-des-lumieres-2022
 
 Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.
 
 Perez, S. (2020, 28 de mayo). YouTube introduces Video Chapters to make it easier to navigate longer videos. *TechCrunch*. https://techcrunch.com/2020/05/28/youtube-introduces-video-chapters-to-make-it-easier-to-navigate-through-longer-videos
+
+Ville de Lyon. (2026, 2 de diciembre). *Le 8 décembre, illuminez la ville avec vos lumignons*. https://www.lyon.fr/node/952755
+
+Ville de Lyon. (s.f.-a). *Histoire de la Fête*. Fête des Lumières. Recuperado el 16 de diciembre de 2026, de https://www.fetedeslumieres.lyon.fr/fr/page/histoire-de-la-fete
+
+Ville de Lyon. (s.f.-b). *Édition 2026*. Fête des Lumières. Recuperado el 16 de diciembre de 2026, de https://www.fetedeslumieres.lyon.fr/fr/edition/edition-2026
 
 The YouTube Team. (2024, 10 de diciembre). *Break down language barriers with auto dubbing on YouTube*. YouTube Official Blog. https://blog.youtube/news-and-events/auto-dubbing-on-youtube/
 
