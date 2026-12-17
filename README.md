@@ -6,8 +6,6 @@
 **Asignatura:** 20.644 · Cultura Digital (UOC)\
 **Fecha:** diciembre de 2026
 
-> 🚧 **Ensayo en redacción.** Este repositorio se escribe en abierto y se irá actualizando hasta la fecha de entrega.
-
 ---
 
 ## Índice
@@ -32,7 +30,7 @@ Para Manovich (2013, cap. 3), la historia del ordenador como metamedio tiene dos
 
 ### ¿Cómo se reconoce un híbrido?
 
-La hibridación se confunde a menudo con la multimedia, y la diferencia es la clave de este ensayo. En la multimedia, los medios aparecen uno junto a otro y cada uno conserva su interfaz. El ejemplo de Manovich es una página web con un texto y un vídeo incrustado: el texto se desplaza, el vídeo se reproduce, y ninguno afecta al otro. En un híbrido, en cambio, las técnicas de los medios se fusionan y dan pie a «nuevas gestalts de medios», una experiencia que no es la suma de sus partes (Manovich, 2013, cap. 3). Una prueba práctica que propone el autor es comprobar si cambia la estructura de los datos: en la multimedia, «el vídeo sigue siendo vídeo».
+La hibridación se confunde a menudo con la multimedia, y la diferencia es la clave de este ensayo. En la multimedia, los medios aparecen uno junto a otro y cada uno conserva su interfaz. El ejemplo de Manovich es una página web con un texto y un vídeo incrustado: el texto se desplaza, el vídeo se reproduce y ninguno afecta al otro. En un híbrido, en cambio, las técnicas de los medios se fusionan y dan pie a «nuevas gestalts de medios», una experiencia que no es la suma de sus partes (Manovich, 2013, cap. 3). Una prueba práctica que propone el autor es comprobar si cambia la estructura de los datos: en la multimedia, «el vídeo sigue siendo vídeo».
 
 La hibridación tampoco es remediación. En la remediación, un medio se apropia de las técnicas de otro para rivalizar con él o redefinirse (Bolter y Grusin, 1999/2011), como Prime Video con el videoclub. En la hibridación, las técnicas de varios medios se fusionan y nace una especie distinta.
 
@@ -190,11 +188,11 @@ Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Edit
 
 Perez, S. (2020, 28 de mayo). YouTube introduces Video Chapters to make it easier to navigate longer videos. *TechCrunch*. https://techcrunch.com/2020/05/28/youtube-introduces-video-chapters-to-make-it-easier-to-navigate-through-longer-videos
 
-Ville de Lyon. (2026, 2 de diciembre). *Le 8 décembre, illuminez la ville avec vos lumignons*. https://www.lyon.fr/node/952755
-
 Ville de Lyon. (s.f.-a). *Histoire de la Fête*. Fête des Lumières. Recuperado el 16 de diciembre de 2026, de https://www.fetedeslumieres.lyon.fr/fr/page/histoire-de-la-fete
 
 Ville de Lyon. (s.f.-b). *Édition 2026*. Fête des Lumières. Recuperado el 16 de diciembre de 2026, de https://www.fetedeslumieres.lyon.fr/fr/edition/edition-2026
+
+Ville de Lyon. (2026, 2 de diciembre). *Le 8 décembre, illuminez la ville avec vos lumignons*. https://www.lyon.fr/node/952755
 
 The YouTube Team. (2024, 10 de diciembre). *Break down language barriers with auto dubbing on YouTube*. YouTube Official Blog. https://blog.youtube/news-and-events/auto-dubbing-on-youtube/
 
