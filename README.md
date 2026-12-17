@@ -139,7 +139,30 @@ Además, el videomapping es efímero: solo existe esas noches y en ese lugar, y 
 
 ## Conclusiones
 
-_En redacción._
+### Dos híbridos, dos direcciones
+
+Vistos con las gafas de Manovich, los dos casos superan la prueba que separa la hibridación de la multimedia: en ninguno de ellos «el vídeo sigue siendo vídeo». En YouTube, la línea de tiempo se ha convertido en un índice, una gráfica y un sistema de enlaces; en Lyon, el fotograma ha tomado la forma de una fachada. En los dos, las técnicas de medios distintos solo pueden encontrarse porque antes se han convertido en software (Manovich, 2013, p. 183).
+
+Cada caso, sin embargo, representa uno de los dos tipos de híbridos que distingue el autor, y apuntan en direcciones opuestas:
+
+| | YouTube | Videomapping en la Fête des Lumières |
+|---|---|---|
+| **Tipo de híbrido** | Nueva forma de navegar e interaccionar | Nueva forma de representar |
+| **Dónde se produce la hibridación** | En la interfaz: la barra de reproducción | En la imagen: la fachada |
+| **Medios que se fusionan** | Vídeo, libro, visualización de datos, hipertexto, voz sintética | Arquitectura, animación 3D, cine, sonido, iluminación, inteligencia artificial |
+| **Relación con la pantalla** | El vídeo se transforma dentro de ella | La imagen sale de ella y ocupa la ciudad |
+| **Relación con el tiempo** | Siempre disponible, a la carta | Efímero: unas noches y un lugar |
+| **Espectador** | Individual, guiado por los datos de todos | Colectivo, en la calle |
+
+### Del VHS a la hibridación
+
+Este ensayo cierra el recorrido de mis tres PEC. El VHS dio al espectador el control sobre el tiempo de la imagen. Prime Video remedió el videoclub: lo imitó para sustituirlo. YouTube y el videomapping ya no imitan a ningún medio anterior, sino que mezclan las técnicas de varios y crean algo nuevo. La imagen en movimiento ha pasado de ser un objeto, la cinta, a ser un servicio, el *streaming*, y finalmente un conjunto de técnicas que el software puede combinar con cualquier otra.
+
+### ¿Cómo escribiría hoy Manovich su libro?
+
+El planteamiento de esta PEC preguntaba qué ejemplos elegiría Manovich si volviera a escribir su libro y qué formato le daría. Los dos casos dan una pista sobre lo primero: los capítulos, «Lo más repetido», el doblaje automático o el *deepfake* del Grand Mix no existían cuando se publicó *El software toma el mando*. Las nuevas especies aparecen, efectivamente, «de la noche a la mañana» (Manovich, 2013, p. 118). El propio autor lo comprobó: al revisar su primer borrador, descubrió que algunos de los servicios de medios sociales que analizaba «ya no existen» (Manovich, 2013, «Introducción»).
+
+Por eso creo que hoy no lo escribiría como un libro cerrado, sino como este ensayo. De hecho, ya lo hizo en parte: antes de editarlo, publicó en 2008 la primera versión en internet, con licencia Creative Commons, y explicó que, como el software y los servicios web, el libro podría cambiar «tan a menudo como quiera», con nuevas «funciones» y «correcciones de errores» (Manovich, 2008, traducción propia). Hoy, ese libro en versiones sería un repositorio abierto en el que el texto convive con imágenes, tablas y enlaces, que se corrige cuando un medio cambia y que otros pueden comentar o reutilizar gracias a su licencia libre. Mientras escribía este ensayo, he ido publicando cada apartado, y el historial de versiones guarda ese proceso. Un repositorio así sería, en sí mismo, un nuevo medio de escritura: el ensayo académico con las normas de la cultura participativa.
 
 ## Referencias bibliográficas
 
@@ -161,6 +184,8 @@ Kay, A. y Goldberg, A. (1977). Personal dynamic media. *Computer*, *10*(3), 31-4
 
 LyonMag. (2022, 12 de diciembre). *Le Grand Mix du musée des Beaux-Arts aux Terreaux sacré meilleure illumination de la Fête des Lumières 2022*. https://www.lyonmag.com/article/127388/le-grand-mix-du-musee-des-beaux-arts-aux-terreaux-sacre-meilleure-illumination-de-la-fete-des-lumieres-2022
 
+Manovich, L. (2008, 21 de noviembre). *Software takes command* [Publicación en un foro]. Rhizome. https://old.rhizome.org/community/14086/
+
 Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.
 
 Perez, S. (2020, 28 de mayo). YouTube introduces Video Chapters to make it easier to navigate longer videos. *TechCrunch*. https://techcrunch.com/2020/05/28/youtube-introduces-video-chapters-to-make-it-easier-to-navigate-through-longer-videos
@@ -177,7 +202,9 @@ YouTube. (2022, 18 de mayo). *YouTube Video Player Updates: Most Replayed, Video
 
 ## Herramientas de inteligencia artificial
 
-_En redacción._
+Anthropic. (2026). *Claude* (versión Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
+
+Se ha utilizado Claude (Anthropic, 2026) como apoyo para revisar la estructura del ensayo, buscar y contrastar fuentes y corregir borradores. El contenido final ha sido revisado y adaptado por el autor.
 
 ## Licencia
 
